@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span> PORTFOLIO<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a class="active" href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+    </nav>
+    <a class="header-cta" href="resume.html">Explore Profile <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> PERSONAL PORTFOLIO · 2026</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1><span class="name-placeholder">Janani N</span><br><span class="gradient-text">Computer Science</span><br>Engineering Student.</h1>
+        <p class="hero-description">I am a Computer Science Engineering student passionate about software development, problem-solving and building useful technology solutions.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="resume.html">View My Resume <span>↗</span></a>
+          <a class="btn btn-outline" href="biodata.html">Explore Bio-data</a>
+        </div>
+        <div class="hero-meta"><span>✦ Curious learner</span><span>✦ Aspiring developer</span><span>✦ Problem solver</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="photo-frame">
+          <img src="image.jpeg" alt="Your profile photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-fallback"><span>ADD<br>YOUR<br>PHOTO</span><small>images/profile.jpg</small></div>
+        </div>
+        <div class="floating-card card-top"><span class="mini-icon">✦</span><div><strong>Always learning</strong><small>Growing every day</small></div></div>
+        <div class="floating-card card-bottom"><span class="mini-icon blue-icon">⌘</span><div><strong>Technology</strong><small>Turning ideas into reality</small></div></div>
+        <div class="visual-caption">CREATIVITY <span>×</span> TECHNOLOGY</div>
+      </div>
+    </section>
+
+    <section class="intro-strip section-wrap reveal">
+      <div><span class="section-index">01 / INTRODUCTION</span><h2>Building skills.<br><span class="muted-heading">Creating possibilities.</span></h2></div>
+      <p>This website presents my academic journey, technical abilities and personal details. Explore the pages to know more about me.</p>
+    </section>
+
+    <section class="feature-grid section-wrap">
+      <a class="feature-card resume-card reveal" href="resume.html">
+        <div class="feature-top"><span class="feature-number">01</span><span class="feature-arrow">↗</span></div>
+        <div class="feature-icon">▤</div><h3>My Resume</h3>
+        <p>Education, skills, projects, certifications and career objective in one place.</p>
+        <span class="feature-link">VIEW RESUME <b>→</b></span>
+      </a>
+      <a class="feature-card bio-card reveal" href="biodata.html">
+        <div class="feature-top"><span class="feature-number">02</span><span class="feature-arrow">↗</span></div>
+        <div class="feature-icon">◈</div><h3>My Bio-data</h3>
+        <p>A clear overview of my personal information, interests and contact details.</p>
+        <span class="feature-link">VIEW BIO-DATA <b>→</b></span>
+      </a>
+    </section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand" href="index.html"><span class="brand-mark">P</span> PORTFOLIO<span class="brand-dot">.</span></a><span>Designed with purpose · © <span class="year"></span> Janani N</span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
